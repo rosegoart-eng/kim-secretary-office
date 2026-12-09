@@ -384,7 +384,7 @@
       <span class="logo" aria-hidden="true">ㄱ</span>
       <div class="brand">
         <h1>김비서의 비서실</h1>
-        <p>12.9 수 · 오늘도 조용히 일하는 중</p>
+        <p>12.10 목 · 오늘도 조용히 일하는 중</p>
       </div>
       <button class="spark" id="spark" type="button" aria-label="비서실 노트 열기">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -532,7 +532,7 @@
     </section>
 
     <footer>
-      <p>김비서가 아람님을 위해 정리한 비서실 · 2026. 12. 9. 기준</p>
+      <p>김비서가 아람님을 위해 정리한 비서실 · 2026. 12. 10. 기준</p>
       <p>완료 표시는 이 기기에만 저장돼요</p>
     </footer>
   </main>
@@ -540,19 +540,61 @@
   <!-- ══════════ list (moves between views) ══════════ -->
   <div class="list" id="list">
 
+    <article class="card" data-id="minix" data-cat="schedule" data-tags="today action">
+      <div class="card-top">
+        <span class="tile tile-schedule" aria-hidden="true">🔧</span>
+        <button class="card-main" type="button" aria-expanded="false">
+          <span class="when hot">오늘 12/10 오전 10:00</span>
+          <h3>미닉스 김치냉장고 방문 A/S</h3>
+          <p class="sub">기사님 방문 접수 완료 · 냉장고 안은 미리 비워 두세요</p>
+        </button>
+        <button class="check" type="button" aria-pressed="false" aria-label="완료 표시: 미닉스 김치냉장고 방문 A/S"><svg viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.4"/></svg></button>
+      </div>
+      <div class="detail"><div class="detail-in"><div class="detail-body">
+        <dl class="kv">
+          <div><dt>증상</dt><dd>표시등·버튼 동시 점멸 + 삑삑 경고음 (냉기는 나오고 있어요)</dd></div>
+          <div><dt>접수</dt><dd>2026-12-09 대리 전화로 방문 예약 완료 · 09:20 알림 등록</dd></div>
+          <div><dt>비용</dt><dd>결함 판정이면 무상 · 고객 과실이면 유상일 수 있어요</dd></div>
+          <div><dt>준비</dt><dd>식품은 미리 덜어 두고, 구매 내역·정품등록 확인 가능한 상태로</dd></div>
+        </dl>
+        <p class="note">방문 결과 알려주시면, 유상 수리로 나올 경우 제가 다시 이의 제기해 볼게요.</p>
+      </div></div></div>
+    </article>
+
+    <article class="card" data-id="voucher" data-cat="benefit" data-tags="today action">
+      <div class="card-top">
+        <span class="tile tile-benefit" aria-hidden="true">💳</span>
+        <button class="card-main" type="button" aria-expanded="false">
+          <span class="when hot">오늘 10:00 확인</span>
+          <h3>소상공인 경영안정 바우처</h3>
+          <p class="sub">지원 대상자 선정 완료 · 카드 지급·잔액 확인 후 공과금으로 사용</p>
+        </button>
+        <button class="check" type="button" aria-pressed="false" aria-label="완료 표시: 소상공인 경영안정 바우처"><svg viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.4"/></svg></button>
+      </div>
+      <div class="detail"><div class="detail-in"><div class="detail-body">
+        <dl class="kv">
+          <div><dt>상태</dt><dd>2026-12-08 지원 대상자 선정 안내 확인</dd></div>
+          <div><dt>사용</dt><dd>공과금 · 본인 4대 보험료 · 연료비 (본인 명의 카드 일시불)</dd></div>
+          <div><dt>기한</dt><dd><b>2026-12-31</b>까지 사용</dd></div>
+          <div><dt>다음</dt><dd>카드 지급·잔액이 확인되면 바로 알려드릴게요</dd></div>
+        </dl>
+        <p class="note">폐업은 2027년 1월 이후로 잡혀 있어요. 1인 자영업자 출산급여는 출산일 현재 사업자 유지가 조건이에요.</p>
+      </div></div></div>
+    </article>
+
     <article class="card" data-id="cardpay" data-cat="admin" data-tags="action">
       <div class="card-top">
         <span class="tile tile-admin" aria-hidden="true">🛡️</span>
         <button class="card-main" type="button" aria-expanded="false">
           <span class="when hot">12/5 출금일 지남 · 확인 필요</span>
           <h3>보험료 카드납 전환 · 해피콜</h3>
-          <p class="sub">DB손보 카드납·해피콜 직접 진행 중 · 삼성 보완 회신 대기</p>
+          <p class="sub">DB손보 출금결과 보안메일 도착(비밀번호 필요) · 삼성 보완 회신 대기</p>
         </button>
         <button class="check" type="button" aria-pressed="false" aria-label="완료 표시: 보험료 카드납 전환 정리"><svg viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.4"/></svg></button>
       </div>
       <div class="detail"><div class="detail-in"><div class="detail-body">
         <dl class="kv">
-          <div><dt>출금</dt><dd>12/5(토) 첫 출금일이 지났어요 · 실제 출금·변경 여부는 아직 확인 안 됨</dd></div>
+          <div><dt>출금</dt><dd>12/5(토) 첫 출금일이 지났어요 · 12/9 출금결과 보안메일이 왔지만 비밀번호가 걸려 있어 아직 못 열었어요</dd></div>
           <div><dt>DB손해</dt><dd>카드납 변경·카톡 해피콜은 아람님이 직접 진행 중 · 홈페이지에서는 변경 불가</dd></div>
           <div><dt>신한라이프</dt><dd>앱이나 고객센터로 문의가 필요해요</dd></div>
           <div><dt>삼성화재</dt><dd>보완서류 제외 요청을 채팅상담으로 전달 완료 · 심사 회신 대기</dd></div>
@@ -567,14 +609,14 @@
         <button class="card-main" type="button" aria-expanded="false">
           <span class="when hot">12/15 마감</span>
           <h3>서울형 손주돌봄수당 12월 본 신청</h3>
-          <p class="sub">결정통지서·가족관계증명서 확보 · 조부모님 통장사본·연락처 대기</p>
+          <p class="sub">서류 확보 완료 · 두 분 휴대폰 번호만 받으면 바로 제출</p>
         </button>
         <button class="check" type="button" aria-pressed="false" aria-label="완료 표시: 서울형 손주돌봄수당 12월 신청"><svg viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.4"/></svg></button>
       </div>
       <div class="detail"><div class="detail-in"><div class="detail-body">
         <dl class="kv">
           <div><dt>확보</dt><dd>아이돌봄 결정통지서(시간제 다형) · 가족관계증명서(상세) 준비 완료</dd></div>
-          <div><dt>대기</dt><dd>조부모님 수급자 통장사본 · 두 분 연락처 (아직 수령 전)</dd></div>
+          <div><dt>대기</dt><dd>이옥주·김영일 두 분 휴대폰 번호 (통장사본은 확보 완료)</dd></div>
           <div><dt>다음</dt><dd>받는 대로 몽땅정보통 임시저장 건에 첨부해 최종 제출</dd></div>
           <div><dt>기한</dt><dd><b>2026-12-15</b>까지</dd></div>
         </dl>
@@ -615,7 +657,7 @@
           <div><dt>일시</dt><dd>2027년 1월 3일(일) 런치 1부 <b>11:00</b></dd></div>
           <div><dt>조건</dt><dd>테이블석 · 성인 2 · 유아 1 · 유아용 의자 1</dd></div>
           <div><dt>예약 시</dt><dd>자리가 나면 저장된 카드로 보증금 결제 · 식사하면 전액 환불 · 이틀 전까지 무료 취소</dd></div>
-          <div><dt>현재</dt><dd>오늘(12/9) 아침 회차까지 1월 3일 날짜 자체가 비활성화 상태예요</dd></div>
+          <div><dt>현재</dt><dd>오늘(12/10) 아침 07:22 회차까지 1월 3일만 계속 막혀 있어요 · 1월의 다른 날짜는 열려 있어서 매진으로 보여요</dd></div>
         </dl>
         <p class="note">자리가 나오면 다시 묻지 않고 바로 예약해 둘게요.</p>
       </div></div></div>
@@ -644,7 +686,7 @@
       <div class="card-top">
         <span class="tile tile-admin" aria-hidden="true">🛡️</span>
         <button class="card-main" type="button" aria-expanded="false">
-          <span class="when hot">내일(12/10) 기한</span>
+          <span class="when hot">오늘(12/10) 기한</span>
           <h3>네이버페이 고객확인제도 재이행</h3>
           <p class="sub">기한 전에 처리해야 해요 · 인스타그램 새 로그인 확인도</p>
         </button>
@@ -764,13 +806,13 @@
         <button class="card-main" type="button" aria-expanded="false">
           <span class="when">12/12 (토) 10:30</span>
           <h3>빕스 미아점 예약</h3>
-          <p class="sub">3인 · 15분 지각 시 자동취소 · 주차 3시간 무료</p>
+          <p class="sub">5명으로 확정 · 15분 지각 시 자동취소 · 주차 3시간 무료</p>
         </button>
         <button class="check" type="button" aria-pressed="false" aria-label="완료 표시: 빕스 미아점 예약"><svg viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.4"/></svg></button>
       </div>
       <div class="detail"><div class="detail-in"><div class="detail-body">
         <dl class="kv">
-          <div><dt>일시</dt><dd>2026년 12월 12일(토) 오전 <b>10:30</b> · 3인</dd></div>
+          <div><dt>일시</dt><dd>2026년 12월 12일(토) 오전 <b>10:30</b> · 5명</dd></div>
           <div><dt>출입</dt><dd>주말 오픈 시간대라 네이버 예약 소식란 출입 안내 참고</dd></div>
           <div><dt>할인</dt><dd>보유 1인 식사권(~12/20) · 카드 포인트 사용 가능 (상품권·H.point 중복 불가)</dd></div>
         </dl>
@@ -912,7 +954,7 @@
 
     <div class="note-row">
       <span class="e" aria-hidden="true">📌</span>
-      <span class="tx"><span class="k">다음 일정</span><span class="v">12/10 네이버페이·바우처 확인 · 12/12 빕스 · 12/15 손주돌봄</span></span>
+      <span class="tx"><span class="k">다음 일정</span><span class="v">12/10 미닉스 A/S 10시 · 12/12 빕스 5명 · 12/15 손주돌봄</span></span>
     </div>
     <div class="note-row">
       <span class="e" aria-hidden="true">👀</span>
